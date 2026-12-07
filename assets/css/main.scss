@@ -102,15 +102,41 @@ h1, h2, h3, h4 {
   margin: 0.3rem 0;
 }
 
-.pub-icons a { font-size: 1.1rem; }
+/* Publications : icônes */
+.pub-icons a {
+  color: #1F6A7A;
+  font-size: 1.1rem;
+  margin-right: 0.8rem;
+  text-decoration: none;
+  border-bottom: none;
+}
+.pub-icons a:hover { color: #15515E; }
 
-.archive__item {
-  max-width: 42rem;      /* plus petit = retour à la ligne plus tôt */
+/* Publications : titres et texte plus petits */
+.page__content .archive__item-title,
+.archive__item-title {
+  font-size: 1.05rem !important;
+  line-height: 1.35 !important;
+  margin: 1.5rem 0 0.3rem 0 !important;
+  text-decoration: none;
 }
 
+.page__content .archive__item p,
+.archive__item p {
+  font-size: 0.85rem !important;
+  line-height: 1.5 !important;
+  margin: 0.3rem 0 !important;
+}
+
+/* Largeur du bloc : retour à la ligne plus tôt */
+.archive__item {
+  max-width: 40rem;
+}
+
+/* Barre latérale : retour à la ligne autorisé */
 .author__urlset li,
 .author__urlset a {
-  white-space: normal;
+  white-space: normal !important;
   line-height: 1.4;
 }
-.author__content { padding-right: 1rem; }
+.author__urlset li { padding-right: 0.5rem; }
