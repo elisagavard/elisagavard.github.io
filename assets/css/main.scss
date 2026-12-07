@@ -162,3 +162,11 @@ h1, h2, h3, h4 {
   text-overflow: clip !important;
   white-space: normal !important;
 }
+
+/* Pas de soulignement au survol du titre (le titre n'est plus un lien) */
+.archive__item:hover .archive__item-title,
+.archive__item .archive__item-title:hover,
+.archive__item-title:hover {
+  text-decoration: none !important;
+  color: #1F6A7A !important;   /* garde la couleur du titre, même au survol */
+}
