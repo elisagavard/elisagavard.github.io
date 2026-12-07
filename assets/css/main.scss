@@ -76,3 +76,14 @@ h1, h2, h3, h4 {
   display: block;
   margin: 0 0 0.5rem 0;  /* petit espace sous le logo */
 }
+
+.pub-icons a {
+  color: #1F6A7A;          /* rouge comme Eva ; ou #1F6A7A pour ton bleu pétrole */
+  font-size: 1.25rem;
+  margin-right: 0.8rem;
+  text-decoration: none;
+  border-bottom: none;
+}
+.pub-icons a:hover { color: #6e0e0e; }
+
+.archive__item-title { text-decoration: none; }
