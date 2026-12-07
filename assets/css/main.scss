@@ -87,3 +87,30 @@ h1, h2, h3, h4 {
 .pub-icons a:hover { color: #6e0e0e; }
 
 .archive__item-title { text-decoration: none; }
+
+/* Publications : texte et titres plus petits */
+.archive__item-title {
+  font-size: 1.1rem;     /* titre de chaque publication */
+  line-height: 1.35;
+  margin-top: 1.5rem;
+}
+
+.archive__item p,
+.archive__item .page__meta {
+  font-size: 0.85rem;    /* citation, "Published in" */
+  line-height: 1.5;
+  margin: 0.3rem 0;
+}
+
+.pub-icons a { font-size: 1.1rem; }
+
+.archive__item {
+  max-width: 42rem;      /* plus petit = retour à la ligne plus tôt */
+}
+
+.author__urlset li,
+.author__urlset a {
+  white-space: normal;
+  line-height: 1.4;
+}
+.author__content { padding-right: 1rem; }
