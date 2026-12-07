@@ -143,13 +143,13 @@ h1, h2, h3, h4 {
 
 @media (min-width: 64em) {
   .sidebar {
-    width: 15rem !important;
+    width: 13rem !important;
     overflow: visible !important;
   }
   .page,
   .archive,
   .page__content {
-    width: calc(100% - 16rem) !important;
+    width: calc(100% - 14rem) !important;
     padding-left: 0 !important;
     padding-right: 0 !important;
   }
