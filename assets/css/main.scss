@@ -72,9 +72,11 @@ h1, h2, h3, h4 {
 }
 
 .logo-uga {
-  max-width: 200px;   /* taille plus petite */
+  height: 60px;          /* hauteur du logo, à ajuster */
+  width: auto;           /* garde les proportions */
+  max-width: none;
   display: block;
-  margin: 0 0 0.5rem 0;  /* petit espace sous le logo */
+  margin: 0 0 0.5rem 0;
 }
 
 .pub-icons a {
